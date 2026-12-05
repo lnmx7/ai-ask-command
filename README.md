@@ -4,6 +4,7 @@
 
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/ai-ask-command)
 
+**Language:** JavaScript  
 `Discord` `Discord.js` `Slash Commands` `AI` `Gemini` `Chatbot` `fetch` `Cooldown` `Bot` `Code`
 
 ## 🚀 Setup
