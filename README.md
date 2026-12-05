@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/ai-ask-command)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `AI` `Gemini` `Chatbot` `fetch` `Cooldown` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `AI` `Gemini` `Chatbot` `fetch` `Cooldown` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in an `ask.js` file inside the `commands` folder
