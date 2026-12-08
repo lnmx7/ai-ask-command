@@ -2,7 +2,7 @@
 
 > An /ask slash command that sends the member's question to Google Gemini and returns the answer in chat. It has a per-user cooldown, deferred reply, long answer trimming and error handling, with no extra packages. The model name and API key come from environment variables.
 
-[🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/ai-ask-command)
+[🌐 Live page / صفحة المشروع](https://lnmxapp.com/w/ai-ask-command)
 
 **Language:** JavaScript  
 `Discord` `discord.js` `Slash Commands` `AI` `Gemini` `Chatbot` `fetch` `Cooldown` `Bot` `Code`
@@ -35,6 +35,6 @@ See [`ask.js`](ask.js).
 أمر سلاش /ask يرسل سؤال العضو لنموذج Google Gemini ويرجع الجواب في الشات. فيه كولداون لكل عضو، وتأجيل الرد، وقطع الجواب الطويل، ومعالجة الأخطاء، بدون أي مكتبة إضافية. اسم النموذج ومفتاح الـ API من متغيرات البيئة.
 
 ---
-Made with ❤️ — more projects at https://ahmadds.qzz.io
+Made with ❤️ — more projects at https://lnmxapp.com
 
 📦 [All versions / كل الإصدارات](https://github.com/lnmx7/ai-ask-command/releases)
